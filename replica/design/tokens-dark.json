@@ -1,0 +1,9 @@
+{
+  "color": {
+    "bg": "#1a1e20", "surface": "#23292c", "border": "#353d41", "border-input": "#7f8a8f",
+    "text": "#e9eae7", "text-muted": "#a7afb2", "accent": "#8cc4b9", "on-accent": "#12201e",
+    "danger": "#f0907f", "success": "#86c99d"
+  },
+  "pairs": [["text","bg"],["text","surface"],["text-muted","bg"],["text-muted","surface"],
+    ["on-accent","accent"],["accent","bg"],["accent","surface"],["danger","surface"],["success","surface"],["border-input","surface","ui"]]
+}
