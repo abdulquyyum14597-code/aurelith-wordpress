@@ -1,0 +1,20 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": { "title": "Aurelith Surfaces", "description": "Premium custom block theme for a fictional quartz and porcelain brand.", "author": "abdulquyyum14597-code" },
+	"landingPage": "/",
+	"preferredVersions": { "php": "8.3", "wp": "latest" },
+	"features": { "networking": true },
+	"steps": [
+		{
+			"step": "installPlugin",
+			"pluginData": { "resource": "git:directory", "url": "https://github.com/abdulquyyum14597-code/aurelith-wordpress", "ref": "main", "path": "plugin/aurelith-core" },
+			"options": { "activate": true, "targetFolderName": "aurelith-core" }
+		},
+		{
+			"step": "installTheme",
+			"themeData": { "resource": "git:directory", "url": "https://github.com/abdulquyyum14597-code/aurelith-wordpress", "ref": "main", "path": "theme/aurelith" },
+			"options": { "activate": true, "targetFolderName": "aurelith" }
+		},
+		{ "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; aurelith_seed();" }
+	]
+}

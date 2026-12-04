@@ -1,0 +1,10 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/",
+	"login": false,
+	"steps": [
+		{ "step": "activatePlugin", "pluginPath": "aurelith-core/aurelith-core.php" },
+		{ "step": "activateTheme", "themeFolderName": "aurelith" },
+		{ "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; echo aurelith_seed();" }
+	]
+}
