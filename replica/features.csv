@@ -1,0 +1,31 @@
+feature,area,priority,original,clone,notes
+mega menu nav,global,must,yes,yes,
+search overlay,global,should,yes,partial,"search page with core search, not an overlay"
+footer columns + social,global,must,yes,yes,
+home hero,home,must,yes,yes,
+colour carousel,home,must,yes,yes,
+tools grid,home,should,yes,yes,
+testimonials,home,should,yes,yes,
+newsletter form,home,should,yes,yes,
+catalog grid,catalog,must,yes,yes,
+catalog filters,catalog,must,yes,yes,
+surface gallery,detail,must,yes,yes,
+finish/thickness options,detail,must,yes,yes,
+spec tabs (specs/edges/care),detail,must,yes,yes,
+similar surfaces,detail,should,yes,yes,
+sample basket max 4,samples,must,yes,yes,
+where to buy,dealers,must,yes,yes,
+inspiration gallery,content,should,yes,yes,
+journal,content,should,yes,yes,
+care & warranty,content,should,yes,yes,
+sustainability,content,could,yes,yes,
+professionals,content,could,yes,yes,
+faq,content,could,yes,yes,
+contact form,content,should,yes,yes,
+compare surfaces,detail,should,yes,yes,
+room preview,tools,could,no,yes,our value-add
+style finder quiz,tools,could,no,yes,our value-add
+price tier,catalog,could,no,yes,our value-add
+dark mode,global,could,no,yes,our value-add
+3D/AR visualiser,tools,could,yes,skip,third-party licensed tool
+region sites,global,could,yes,skip,not needed for demo
