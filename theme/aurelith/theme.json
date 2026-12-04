@@ -1,0 +1,111 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": { "contentSize": "720px", "wideSize": "1320px" },
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": false,
+			"palette": [
+				{ "slug": "bg", "name": "Honed", "color": "#eeeeeb" },
+				{ "slug": "surface", "name": "Chalk", "color": "#fafaf8" },
+				{ "slug": "border", "name": "Joint", "color": "#d6d8d5" },
+				{ "slug": "border-input", "name": "Grout", "color": "#7d878b" },
+				{ "slug": "fg", "name": "Basalt", "color": "#22272a" },
+				{ "slug": "text-muted", "name": "Slate", "color": "#555f64" },
+				{ "slug": "accent", "name": "Patina", "color": "#2e5e58" },
+				{ "slug": "on-accent", "name": "On patina", "color": "#ffffff" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"slug": "sans",
+					"name": "Schibsted Grotesk",
+					"fontFamily": "\"Schibsted Grotesk\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Schibsted Grotesk",
+							"fontWeight": "400 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" ]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "xs", "name": "XS", "size": "0.8125rem", "fluid": false },
+				{ "slug": "sm", "name": "S", "size": "0.9375rem", "fluid": false },
+				{ "slug": "md", "name": "M", "size": "1.0625rem", "fluid": false },
+				{ "slug": "lg", "name": "L", "size": "1.375rem", "fluid": { "min": "1.25rem", "max": "1.375rem" } },
+				{ "slug": "xl", "name": "XL", "size": "2.25rem", "fluid": { "min": "1.75rem", "max": "2.25rem" } },
+				{ "slug": "xxl", "name": "XXL", "size": "3.5rem", "fluid": { "min": "2.375rem", "max": "3.5rem" } },
+				{ "slug": "display", "name": "Display", "size": "5.5rem", "fluid": { "min": "3rem", "max": "5.5rem" } }
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"spacingSizes": [
+				{ "slug": "10", "name": "4", "size": "0.25rem" },
+				{ "slug": "20", "name": "8", "size": "0.5rem" },
+				{ "slug": "30", "name": "16", "size": "1rem" },
+				{ "slug": "40", "name": "24", "size": "1.5rem" },
+				{ "slug": "50", "name": "40", "size": "clamp(1.75rem, 3vw, 2.5rem)" },
+				{ "slug": "60", "name": "64", "size": "clamp(2.5rem, 5vw, 4rem)" },
+				{ "slug": "70", "name": "112", "size": "clamp(4rem, 9vw, 7rem)" }
+			]
+		}
+	},
+	"styles": {
+		"color": { "background": "var:preset|color|bg", "text": "var:preset|color|fg" },
+		"spacing": {
+			"padding": { "left": "clamp(1rem, 4vw, 3.75rem)", "right": "clamp(1rem, 4vw, 3.75rem)" },
+			"blockGap": "1.25rem"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|sans",
+			"fontSize": "var:preset|font-size|md",
+			"lineHeight": "1.6"
+		},
+		"elements": {
+			"heading": {
+				"typography": { "fontWeight": "500", "lineHeight": "1.08", "letterSpacing": "-0.02em" }
+			},
+			"h1": { "typography": { "fontSize": "var:preset|font-size|xxl" } },
+			"h2": { "typography": { "fontSize": "var:preset|font-size|xl" } },
+			"h3": { "typography": { "fontSize": "var:preset|font-size|lg", "letterSpacing": "-0.01em" } },
+			"link": {
+				"color": { "text": "var:preset|color|fg" },
+				"typography": { "textDecoration": "underline" },
+				":hover": { "color": { "text": "var:preset|color|accent" } }
+			},
+			"button": {
+				"color": { "background": "var:preset|color|accent", "text": "var:preset|color|on-accent" },
+				"border": { "radius": "2px" },
+				"spacing": { "padding": { "top": "0.8rem", "bottom": "0.8rem", "left": "1.4rem", "right": "1.4rem" } },
+				"typography": { "fontSize": "var:preset|font-size|sm", "fontWeight": "600" },
+				":hover": { "color": { "background": "var:preset|color|fg" } }
+			}
+		},
+		"blocks": {
+			"core/navigation": { "typography": { "fontSize": "var:preset|font-size|sm", "fontWeight": "500" } },
+			"core/post-title": { "typography": { "fontSize": "var:preset|font-size|xxl" } },
+			"core/separator": { "color": { "text": "var:preset|color|border" } },
+			"core/quote": {
+				"typography": { "fontSize": "var:preset|font-size|xl", "lineHeight": "1.25" },
+				"border": { "width": "0" }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Header", "area": "header" },
+		{ "name": "footer", "title": "Footer", "area": "footer" }
+	]
+}
