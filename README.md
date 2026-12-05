@@ -85,4 +85,4 @@ npx playwright test            # full e2e + accessibility suite
 
 Photos from Unsplash (photographer list in [CREDITS.md](CREDITS.md)). Icons from Lucide. Font: Schibsted Grotesk (OFL).
 
-Aurelith is a fictional brand. The products, prices, dealers and testimonials are invented for this demo.
+Aurelith is a fictional brand. The products, prices, dealers and testimonials are invented for this demo. 
